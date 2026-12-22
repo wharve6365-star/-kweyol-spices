@@ -1,0 +1,1409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kweyol Spices DM — Authentic Dominican Green Seasoning</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=DM+Sans:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,700;9..144,800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --forest:#0b4225;
+    --forest-dark:#062e18;
+    --olive:#7da32b;
+    --lime:#a8c63f;
+    --cream:#f6f4ec;
+    --card:#ffffff;
+    --ink:#142018;
+    --muted:#58685c;
+    --line:#dfe5dc;
+    --red:#d9381e;
+    --gold:#d9a441;
+    --radius:16px;
+    --shadow:0 2px 4px rgba(11,66,37,.05), 0 14px 36px rgba(11,66,37,.09);
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    font-family:'DM Sans',ui-sans-serif,system-ui,-apple-system,sans-serif;
+    background:var(--cream); color:var(--ink); line-height:1.5;
+    -webkit-font-smoothing:antialiased;
+  }
+  body.no-scroll{overflow:hidden}
+  img,video{display:block;max-width:100%}
+  button{font:inherit}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+
+  /* ---------- Top announcement bar ---------- */
+  .topbar{
+    background:var(--forest-dark); color:#e9f2eb; font-size:12.5px;
+    padding:8px 0; text-align:center; letter-spacing:.02em;
+  }
+  .topbar strong{color:#c9e36b}
+
+  /* ---------- Header ---------- */
+  .site-header{
+    position:sticky;top:0;z-index:40;background:rgba(246,244,236,.92);
+    backdrop-filter:blur(12px);border-bottom:1px solid var(--line);
+  }
+  .header-inner{display:flex;align-items:center;justify-content:space-between;height:72px;gap:12px}
+  .brand{
+    display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--forest);
+  }
+  .brand-mark{
+    width:40px;height:40px;border-radius:50%;background:var(--forest);
+    color:#d6ec79;display:grid;place-items:center;font-size:20px;flex-shrink:0;
+    border:2px solid var(--olive);
+  }
+  .brand-text{display:flex;flex-direction:column;line-height:1.05}
+  .brand-name{
+    font-family:'Caveat',cursive;font-size:24px;font-weight:700;color:var(--forest);
+    letter-spacing:-.01em;
+  }
+  .brand-sub{
+    font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:.12em;
+    color:var(--olive);
+  }
+  .nav-links{display:flex;gap:22px;align-items:center}
+  .nav-links a{
+    color:var(--ink);text-decoration:none;font-weight:600;font-size:14px;
+    transition:.15s;
+  }
+  .nav-links a:hover{color:var(--forest);text-decoration:underline}
+  .header-actions{display:flex;align-items:center;gap:8px}
+  .pill-btn{
+    display:inline-flex;align-items:center;gap:7px;background:var(--card);
+    border:1px solid var(--line);border-radius:999px;padding:8px 14px;
+    font-weight:700;font-size:13px;cursor:pointer;color:var(--ink);
+    transition:.16s;
+  }
+  .pill-btn:hover{border-color:var(--forest);color:var(--forest);transform:translateY(-1px)}
+  .pill-btn.media{background:#eef5e4;border-color:#c5d99b;color:var(--forest)}
+  .cart-btn{
+    display:inline-flex;align-items:center;gap:8px;background:var(--forest);
+    color:#fff;border:1px solid var(--forest);border-radius:999px;
+    padding:9px 16px;font-weight:700;font-size:13.5px;cursor:pointer;
+    transition:.18s;
+  }
+  .cart-btn:hover{background:var(--olive);border-color:var(--olive);transform:translateY(-1px)}
+  .badge{
+    background:#d6ec79;color:var(--forest-dark);border-radius:999px;font-size:11.5px;
+    min-width:20px;height:20px;display:grid;place-items:center;padding:0 6px;
+    font-variant-numeric:tabular-nums;font-weight:800;
+  }
+
+  /* ---------- Hero ---------- */
+  .hero{padding:44px 0 40px}
+  .hero-grid{
+    display:grid;grid-template-columns:1.08fr .92fr;gap:36px;align-items:center;
+  }
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:7px;
+    text-transform:uppercase;letter-spacing:.12em;font-size:11.5px;
+    font-weight:800;color:var(--forest);background:#e6f0d8;
+    padding:6px 12px;border-radius:999px;margin:0 0 16px;
+    border:1px solid #cbdcab;
+  }
+  .hero h1{
+    font-family:'Fraunces',Georgia,serif;
+    font-size:clamp(34px,5.2vw,54px);line-height:1.04;letter-spacing:-.03em;
+    margin:0 0 16px;color:var(--forest-dark);font-weight:800;
+  }
+  .hero h1 em{
+    font-family:'Caveat',cursive;font-style:normal;color:var(--olive);
+    font-weight:700;font-size:1.12em;
+  }
+  .lede{font-size:16.5px;color:var(--muted);max-width:48ch;margin:0 0 24px}
+  .hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:24px}
+  .btn-solid{
+    display:inline-flex;align-items:center;gap:8px;
+    background:var(--forest);color:#fff;border:none;border-radius:999px;
+    padding:13px 24px;font-size:14.5px;font-weight:700;cursor:pointer;
+    text-decoration:none;transition:.18s;
+  }
+  .btn-solid:hover{background:var(--olive);transform:translateY(-1px)}
+  .btn-wa{
+    display:inline-flex;align-items:center;gap:8px;
+    background:#1faa59;color:#fff;border:none;border-radius:999px;
+    padding:13px 22px;font-size:14.5px;font-weight:700;cursor:pointer;
+    text-decoration:none;transition:.18s;
+  }
+  .btn-wa:hover{background:#178f4a;transform:translateY(-1px)}
+  .trust-row{
+    display:flex;gap:16px;flex-wrap:wrap;font-size:12.5px;font-weight:700;
+    color:var(--forest);
+  }
+  .trust-row span{display:inline-flex;align-items:center;gap:6px}
+
+  .hero-visual{
+    position:relative;
+  }
+  .hero-frame{
+    border-radius:22px;overflow:hidden;border:4px solid #fff;
+    box-shadow:var(--shadow);background:#e5edd6;aspect-ratio:1/1;
+  }
+  .hero-frame img,.hero-frame video{
+    width:100%;height:100%;object-fit:cover;
+  }
+  .hero-badge{
+    position:absolute;bottom:-14px;left:-10px;
+    background:var(--card);border:1px solid var(--line);border-radius:14px;
+    padding:12px 16px;box-shadow:var(--shadow);display:flex;align-items:center;gap:10px;
+  }
+  .hero-badge .num{
+    font-family:'Fraunces',serif;font-weight:800;font-size:22px;color:var(--forest);
+    line-height:1;
+  }
+  .hero-badge small{font-size:11.5px;color:var(--muted);font-weight:600;display:block}
+
+  /* ---------- Gallery & Video section ---------- */
+  .section{padding:38px 0}
+  .section-head{
+    display:flex;align-items:flex-end;justify-content:space-between;gap:16px;
+    flex-wrap:wrap;margin-bottom:22px;
+  }
+  .section-head h2{
+    font-family:'Fraunces',serif;font-size:clamp(24px,3.4vw,34px);
+    margin:0;color:var(--forest-dark);letter-spacing:-.025em;
+  }
+  .section-head p{margin:4px 0 0;color:var(--muted);font-size:14.5px}
+
+  .media-layout{
+    display:grid;grid-template-columns:1.15fr .85fr;gap:22px;
+  }
+  .media-stage{
+    background:var(--card);border:1px solid var(--line);border-radius:20px;
+    overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  }
+  .stage-main{
+    position:relative;aspect-ratio:4/3.3;background:#e9f0dc;overflow:hidden;
+  }
+  .stage-main img,.stage-main video{
+    width:100%;height:100%;object-fit:cover;
+  }
+  .stage-tag{
+    position:absolute;top:14px;left:14px;background:rgba(6,46,24,.85);
+    color:#fff;font-size:11.5px;font-weight:700;padding:6px 12px;
+    border-radius:999px;letter-spacing:.03em;
+  }
+  .thumbs{
+    display:grid;grid-template-columns:repeat(6,1fr);gap:8px;padding:12px;
+    background:#fbfaf6;
+  }
+  .thumb-btn{
+    border:2px solid transparent;border-radius:10px;overflow:hidden;
+    padding:0;cursor:pointer;background:#e9f0dc;aspect-ratio:1/1;
+    position:relative;transition:.16s;
+  }
+  .thumb-btn img{width:100%;height:100%;object-fit:cover}
+  .thumb-btn.active{border-color:var(--forest);transform:scale(1.03)}
+  .thumb-btn.video-thumb::after{
+    content:'▶';position:absolute;inset:0;display:grid;place-items:center;
+    background:rgba(6,46,24,.45);color:#fff;font-size:16px;
+  }
+
+  .story-card{
+    background:var(--forest);color:#f3f8ee;border-radius:20px;
+    padding:28px;display:flex;flex-direction:column;justify-content:space-between;
+    box-shadow:var(--shadow);
+  }
+  .story-card h3{
+    font-family:'Fraunces',serif;font-size:24px;margin:0 0 10px;
+    color:#d9ef84;letter-spacing:-.02em;
+  }
+  .story-card p{margin:0 0 18px;font-size:14.5px;color:#d4e4d3;line-height:1.6}
+  .feature-list{list-style:none;padding:0;margin:0 0 22px;display:grid;gap:12px}
+  .feature-list li{
+    display:flex;align-items:flex-start;gap:10px;font-size:14px;font-weight:600;
+  }
+  .feature-icon{
+    width:28px;height:28px;border-radius:50%;background:rgba(214,236,121,.18);
+    color:#d6ec79;display:grid;place-items:center;font-size:14px;flex-shrink:0;
+    border:1px solid rgba(214,236,121,.4);
+  }
+  .story-foot{
+    border-top:1px solid rgba(255,255,255,.15);padding-top:16px;
+    display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;
+    font-size:12.5px;color:#c5d9c3;
+  }
+
+  /* ---------- Toolbar + Products ---------- */
+  .toolbar{
+    display:flex;gap:14px;align-items:center;justify-content:space-between;
+    flex-wrap:wrap;padding:14px 0 22px;
+  }
+  .filters{display:flex;gap:8px;flex-wrap:wrap}
+  .chip{
+    border:1px solid var(--line);background:var(--card);border-radius:999px;
+    padding:8px 16px;font-size:13px;font-weight:700;cursor:pointer;
+    color:var(--muted);transition:.16s;
+  }
+  .chip:hover{color:var(--forest);border-color:var(--olive)}
+  .chip.active{background:var(--forest);color:#fff;border-color:var(--forest)}
+  .search{
+    border:1px solid var(--line);border-radius:999px;padding:10px 18px;
+    font-size:14px;background:var(--card);min-width:220px;outline:none;
+    transition:.16s;
+  }
+  .search:focus{border-color:var(--forest);box-shadow:0 0 0 3px rgba(125,163,43,.2)}
+
+  .grid{
+    display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));
+    gap:22px;padding-bottom:30px;
+  }
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;display:flex;flex-direction:column;transition:.22s;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c5d6b0}
+  .card-media{aspect-ratio:4/3;overflow:hidden;background:#eaf1dd;position:relative}
+  .card-media img{width:100%;height:100%;object-fit:cover;transition:.4s}
+  .card:hover .card-media img{transform:scale(1.05)}
+  .card-tag{
+    position:absolute;top:10px;right:10px;background:var(--forest);
+    color:#d9ef84;font-size:10.5px;font-weight:800;text-transform:uppercase;
+    letter-spacing:.08em;padding:5px 10px;border-radius:999px;
+  }
+  .card-body{padding:16px 18px 18px;display:flex;flex-direction:column;flex:1;gap:6px}
+  .cat{
+    font-size:11px;text-transform:uppercase;letter-spacing:.1em;
+    color:var(--olive);font-weight:800;
+  }
+  .card h3{margin:0;font-size:16.5px;letter-spacing:-.015em;font-weight:800;color:var(--forest-dark)}
+  .desc{margin:0;font-size:13.5px;color:var(--muted);flex:1}
+  .card-foot{
+    display:flex;align-items:center;justify-content:space-between;
+    margin-top:10px;padding-top:12px;border-top:1px solid var(--line);
+  }
+  .price{font-weight:800;font-size:16.5px;color:var(--forest);font-variant-numeric:tabular-nums}
+  .add{
+    background:var(--forest);color:#fff;border:none;border-radius:999px;
+    padding:9px 17px;font-size:12.5px;font-weight:700;cursor:pointer;transition:.18s;
+  }
+  .add:hover{background:var(--olive)}
+  .add:active{transform:scale(.96)}
+
+  .no-results{
+    grid-column:1/-1;text-align:center;padding:60px 20px;color:var(--muted);
+  }
+
+  /* ---------- Contact strip ---------- */
+  .contact-band{
+    background:linear-gradient(135deg,var(--forest-dark),var(--forest));
+    color:#fff;border-radius:22px;padding:32px;margin:20px 0 50px;
+    display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:center;
+    box-shadow:var(--shadow);
+  }
+  .contact-band h2{
+    font-family:'Fraunces',serif;margin:0 0 8px;font-size:28px;color:#d9ef84;
+  }
+  .contact-band p{margin:0;color:#d0e0cf;font-size:14.5px;max-width:52ch}
+  .contact-box{
+    background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);
+    border-radius:16px;padding:18px;display:grid;gap:10px;font-size:13.5px;
+  }
+  .contact-box strong{color:#d9ef84}
+  .contact-box a{color:#fff;text-decoration:none;font-weight:700}
+  .contact-box a:hover{text-decoration:underline}
+
+  /* ---------- Overlay + Drawer ---------- */
+  .overlay{
+    position:fixed;inset:0;background:rgba(6,46,24,.5);opacity:0;
+    pointer-events:none;transition:.3s;z-index:50;
+  }
+  .overlay.show{opacity:1;pointer-events:auto}
+
+  .drawer{
+    position:fixed;top:0;right:0;height:100%;width:min(420px,100%);
+    background:var(--card);display:flex;flex-direction:column;z-index:60;
+    transform:translateX(101%);transition:transform .34s cubic-bezier(.4,0,.2,1);
+    box-shadow:-10px 0 50px rgba(6,46,24,.2);
+  }
+  .drawer.open{transform:translateX(0)}
+  .drawer-head{
+    display:flex;align-items:center;justify-content:space-between;
+    padding:22px 24px;border-bottom:1px solid var(--line);
+  }
+  .drawer-head h2{margin:0;font-size:18px;color:var(--forest-dark)}
+  .icon-btn{
+    background:none;border:none;font-size:26px;line-height:1;cursor:pointer;
+    color:var(--muted);padding:4px 8px;border-radius:8px;transition:.15s;
+  }
+  .icon-btn:hover{background:#edf3e3;color:var(--forest)}
+  .drawer-body{flex:1;overflow-y:auto;padding:8px 24px}
+  .drawer-foot{padding:20px 24px 26px;border-top:1px solid var(--line)}
+  .row{display:flex;justify-content:space-between;align-items:center;font-size:15px}
+  .row strong{font-size:19px;color:var(--forest);font-variant-numeric:tabular-nums}
+  .note{font-size:12.5px;color:var(--muted);margin:8px 0 16px}
+
+  .btn{
+    width:100%;border:none;border-radius:999px;padding:14px;font-size:15px;
+    font-weight:700;cursor:pointer;transition:.18s;
+  }
+  .btn.primary{background:var(--forest);color:#fff}
+  .btn.primary:hover:not(:disabled){background:var(--olive)}
+  .btn:disabled{opacity:.4;cursor:not-allowed}
+
+  .cart-item{
+    display:grid;grid-template-columns:64px 1fr auto;gap:14px;
+    padding:16px 0;border-bottom:1px solid var(--line);align-items:center;
+  }
+  .cart-item:last-child{border-bottom:none}
+  .cart-item img{width:64px;height:64px;border-radius:10px;object-fit:cover}
+  .ci-name{font-size:14px;font-weight:700;margin:0 0 3px;color:var(--forest-dark)}
+  .ci-price{font-size:12.5px;color:var(--muted);margin:0}
+  .ci-right{display:flex;flex-direction:column;align-items:flex-end;gap:8px}
+  .qty{
+    display:inline-flex;align-items:center;border:1px solid var(--line);
+    border-radius:999px;overflow:hidden;
+  }
+  .qty button{
+    background:none;border:none;width:28px;height:28px;cursor:pointer;
+    font-size:15px;color:var(--muted);transition:.15s;
+  }
+  .qty button:hover{background:#edf3e3;color:var(--forest)}
+  .qty span{
+    min-width:26px;text-align:center;font-size:13.5px;font-weight:700;
+    font-variant-numeric:tabular-nums;
+  }
+  .remove{
+    background:none;border:none;font-size:12px;color:var(--muted);
+    cursor:pointer;text-decoration:underline;padding:0;
+  }
+  .remove:hover{color:var(--red)}
+
+  .empty{text-align:center;padding:64px 10px;color:var(--muted);font-size:14.5px}
+  .empty .big{font-size:40px;margin-bottom:12px}
+
+  /* ---------- Modals ---------- */
+  .modal{
+    position:fixed;inset:0;background:rgba(6,46,24,.55);z-index:70;
+    display:grid;place-items:center;padding:20px;
+    opacity:0;pointer-events:none;transition:.25s;
+  }
+  .modal.open{opacity:1;pointer-events:auto}
+  .modal-card{
+    background:var(--card);border-radius:20px;width:min(520px,100%);
+    max-height:90vh;overflow-y:auto;padding:30px;
+    transform:translateY(14px) scale(.98);transition:.28s;
+    box-shadow:0 24px 70px rgba(6,46,24,.35);
+  }
+  .modal.open .modal-card{transform:none}
+  .modal-card h2{margin:0 0 6px;font-size:22px;color:var(--forest-dark)}
+  .modal-sub{font-size:14px;color:var(--muted);margin:0 0 22px}
+  .field{margin-bottom:15px}
+  .field label{
+    display:block;font-size:12px;font-weight:800;margin-bottom:6px;
+    text-transform:uppercase;letter-spacing:.07em;color:var(--muted);
+  }
+  .field input,.field select,.field textarea{
+    width:100%;border:1px solid var(--line);border-radius:10px;
+    padding:12px 14px;font-size:15px;outline:none;background:#faf9f4;
+    transition:.16s;font-family:inherit;color:var(--ink);
+  }
+  .field input:focus,.field select:focus,.field textarea:focus{
+    border-color:var(--forest);background:#fff;
+    box-shadow:0 0 0 3px rgba(125,163,43,.2);
+  }
+  .field-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .form-total{
+    display:flex;justify-content:space-between;align-items:center;
+    padding:16px 0 20px;margin-top:6px;border-top:1px solid var(--line);
+    font-size:15px;
+  }
+  .form-total strong{font-size:20px;color:var(--forest);font-variant-numeric:tabular-nums}
+
+  .success{text-align:center;padding:10px 0}
+  .success .check{
+    width:62px;height:62px;border-radius:50%;background:#e3f3e8;color:var(--forest);
+    display:grid;place-items:center;font-size:30px;margin:0 auto 18px;
+  }
+  .success h2{margin:0 0 10px}
+  .success p{color:var(--muted);font-size:14.5px;margin:0 0 6px}
+  .order-id{
+    font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-weight:700;
+    color:var(--forest);font-size:15px;letter-spacing:.02em;
+  }
+
+  /* Media manager grid */
+  .media-slots{display:grid;gap:12px;margin:16px 0 20px}
+  .slot-row{
+    display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;
+    background:#f8f7f1;border:1px solid var(--line);border-radius:12px;padding:10px 12px;
+  }
+  .slot-info strong{display:block;font-size:13.5px;color:var(--forest-dark)}
+  .slot-info span{font-size:11.5px;color:var(--muted)}
+  .slot-pick{
+    position:relative;overflow:hidden;display:inline-block;
+    background:var(--forest);color:#fff;font-size:12px;font-weight:700;
+    padding:7px 12px;border-radius:999px;cursor:pointer;
+  }
+  .slot-pick input{
+    position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%;
+  }
+
+  /* ---------- Toast ---------- */
+  #toast{
+    position:fixed;bottom:26px;left:50%;transform:translate(-50%,26px);
+    background:var(--forest-dark);color:#fff;padding:12px 22px;border-radius:999px;
+    font-size:13.5px;font-weight:600;z-index:90;opacity:0;pointer-events:none;
+    transition:.28s;white-space:nowrap;box-shadow:0 12px 34px rgba(6,46,24,.35);
+  }
+  #toast.show{opacity:1;transform:translate(-50%,0)}
+
+  /* ---------- Footer ---------- */
+  footer{border-top:1px solid var(--line);padding:32px 0;margin-top:20px;background:#f0eee4}
+  .foot-inner{
+    display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
+    font-size:13.5px;color:var(--muted);
+  }
+  .foot-inner a{color:var(--forest);text-decoration:none;font-weight:700}
+
+  @media (max-width:900px){
+    .hero-grid,.media-layout,.contact-band{grid-template-columns:1fr}
+    .nav-links{display:none}
+  }
+  @media (max-width:600px){
+    .hero{padding:28px 0}
+    .field-row{grid-template-columns:1fr}
+    .modal-card{padding:22px}
+    .search{min-width:0;flex:1}
+    .brand-sub{display:none}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  🇩🇲 Authentic Dominican Green Seasoning · <strong>100% Natural · No Preservatives</strong> · Call/WhatsApp <strong>(767) 245-0213</strong>
+</div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#" class="brand">
+      <span class="brand-mark">🌿</span>
+      <span class="brand-text">
+        <span class="brand-name">Kweyol Spices</span>
+        <span class="brand-sub">DM · Taste the Nature Isle</span>
+      </span>
+    </a>
+    <nav class="nav-links">
+      <a href="#shop">Shop</a>
+      <a href="#gallery">Photos &amp; Video</a>
+      <a href="#story">Why Kweyol</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="pill-btn media" id="openMediaBtn" title="Choose your photos & video from device">📷 Media</button>
+      <button class="cart-btn" id="cartBtn">
+        Cart <span class="badge" id="cartCount">0</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Authentic Dominican Recipe</span>
+      <h1>Green Seasoning made with love from the <em>Nature Isle</em></h1>
+      <p class="lede">
+        Kweyol Spices DM brings you fresh, bold, 100% natural Dominican green seasoning—packed with herbs, peppers, garlic, and island flavor. No preservatives, just pure Kweyol taste.
+      </p>
+      <div class="hero-cta">
+        <a href="#shop" class="btn-solid">🛒 Shop Green Seasoning</a>
+        <a href="https://wa.me/17672450213?text=Hello%20Kweyol%20Spices%20DM!%20I%20would%20like%20to%20order%20Authentic%20Dominican%20Green%20Seasoning." target="_blank" rel="noopener" class="btn-wa">
+          💬 Order via WhatsApp
+        </a>
+      </div>
+      <div class="trust-row">
+        <span>✅ 100% Natural</span>
+        <span>🌿 No Preservatives Added</span>
+        <span>🇩🇲 Made in Dominica</span>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="hero-frame">
+        <img id="heroImg" src="kweyol-5.jpg" alt="Kweyol Spices DM Authentic Dominican Green Seasoning jar" onerror="useFallback(this,'hero')">
+      </div>
+      <div class="hero-badge">
+        <div class="num">100%</div>
+        <div>
+          <strong style="font-size:13.5px;color:var(--forest-dark)">Fresh Ingredients</strong>
+          <small>Bold Flavor · Pure Kweyol</small>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY & VIDEO -->
+<section class="section" id="gallery">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <h2>See the real thing</h2>
+        <p>Tap any photo or watch the promo video. Use the Media button to load your own photos/video from your device.</p>
+      </div>
+      <button class="pill-btn media" id="openMediaBtn2">📷 Load Photos / Video</button>
+    </div>
+
+    <div class="media-layout">
+      <div class="media-stage">
+        <div class="stage-main" id="stageMain">
+          <span class="stage-tag" id="stageTag">Signature Jar</span>
+          <img id="stageMedia" src="kweyol-3.jpg" alt="Kweyol Spices DM jar" onerror="useFallback(this,'jar')">
+        </div>
+        <div class="thumbs" id="thumbs">
+          <button class="thumb-btn active" data-slot="jarClosed" title="Closed Jar">
+            <img src="kweyol-3.jpg" alt="Closed jar" onerror="useFallback(this,'jar')">
+          </button>
+          <button class="thumb-btn" data-slot="jarOpenTop" title="Open Jar Top">
+            <img src="kweyol-1.jpg" alt="Open jar top" onerror="useFallback(this,'open')">
+          </button>
+          <button class="thumb-btn" data-slot="jarOpenSide" title="Open Jar Side">
+            <img src="kweyol-2.jpg" alt="Open jar side" onerror="useFallback(this,'open')">
+          </button>
+          <button class="thumb-btn" data-slot="poster1" title="Poster 1">
+            <img src="kweyol-4.jpg" alt="Taste the Nature Isle poster" onerror="useFallback(this,'poster1')">
+          </button>
+          <button class="thumb-btn" data-slot="poster2" title="Poster 2">
+            <img src="kweyol-5.jpg" alt="Call or WhatsApp poster" onerror="useFallback(this,'poster2')">
+          </button>
+          <button class="thumb-btn video-thumb" data-slot="video" title="Promo Video">
+            <img src="kweyol-4.jpg" alt="Video" onerror="useFallback(this,'poster1')">
+          </button>
+        </div>
+      </div>
+
+      <aside class="story-card" id="story">
+        <div>
+          <h3>Taste the Nature Isle</h3>
+          <p>Every jar of Kweyol Spices DM is crafted from fresh Dominican herbs, garlic, sweet peppers, and authentic island spices—blended to bring bold flavor to chicken, fish, meats, rice, and everyday dishes.</p>
+          <ul class="feature-list">
+            <li><span class="feature-icon">🌱</span> Made with fresh ingredients</li>
+            <li><span class="feature-icon">🥣</span> Bold flavor, pure Kweyol</li>
+            <li><span class="feature-icon">🍲</span> Perfect for every Dominican dish</li>
+            <li><span class="feature-icon">🇩🇲</span> Made in Dominica with love</li>
+          </ul>
+        </div>
+        <div class="story-foot">
+          <span>100% Natural · No Preservatives</span>
+          <span>@KweyolSpicesDM</span>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- SHOP -->
+<section class="section" id="shop">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <h2>Shop Kweyol Spices DM</h2>
+        <p>Choose a single jar, twin pack, family bundle, or wholesale container.</p>
+      </div>
+      <div style="display:flex;gap:8px;align-items:center">
+        <span style="font-size:12.5px;font-weight:700;color:var(--muted)">Currency:</span>
+        <button class="chip active" id="curXcd" type="button">EC$</button>
+        <button class="chip" id="curUsd" type="button">USD $</button>
+      </div>
+    </div>
+
+    <div class="toolbar">
+      <div class="filters" id="filters"></div>
+      <input class="search" id="search" type="search" placeholder="Search jars, bundles, sizes…" aria-label="Search products">
+    </div>
+
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<!-- CONTACT BAND -->
+<section class="wrap" id="contact">
+  <div class="contact-band">
+    <div>
+      <h2>Ready to order or have questions?</h2>
+      <p>Call or WhatsApp us directly at <strong>2450213</strong> / <strong>(767) 245-0213</strong>, or follow Kweyol Spices DM on social media for fresh batches and local delivery updates.</p>
+    </div>
+    <div class="contact-box">
+      <div>📞 Call / WhatsApp: <a href="https://wa.me/17672450213" target="_blank" rel="noopener">(767) 245-0213</a></div>
+      <div>📸 Instagram: <a href="https://instagram.com/kweyolspices.dm" target="_blank" rel="noopener">@kweyolspices.dm</a></div>
+      <div>👍 Facebook: <strong>Kweyol Spices DM</strong></div>
+      <div>🇩🇲 Location: <strong>Dominica — Nature Isle of the Caribbean</strong></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot-inner">
+    <span>© <span id="year"></span> Kweyol Spices DM — Authentic Dominican Green Seasoning</span>
+    <span>Fresh Ingredients · Bold Flavor · Pure Kweyol</span>
+  </div>
+</footer>
+
+<!-- Cart drawer -->
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="drawer" aria-label="Shopping cart">
+  <div class="drawer-head">
+    <h2>Your cart</h2>
+    <button class="icon-btn" id="closeCart" aria-label="Close cart">×</button>
+  </div>
+  <div class="drawer-body" id="cartItems"></div>
+  <div class="drawer-foot">
+    <div class="row"><span>Subtotal</span><strong id="subtotal">EC$0.00</strong></div>
+    <p class="note">Local delivery or pickup in Dominica. Shipping calculated at checkout.</p>
+    <button class="btn primary" id="checkoutBtn">Checkout</button>
+    <button class="btn" id="waCartBtn" style="margin-top:10px;background:#1faa59;color:#fff" type="button">
+      💬 Send Cart via WhatsApp
+    </button>
+  </div>
+</aside>
+
+<!-- Checkout modal -->
+<div class="modal" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+  <div class="modal-card" id="modalCard">
+    <h2 id="checkoutTitle">Complete your order</h2>
+    <p class="modal-sub">Enter your delivery details and preferred payment method.</p>
+    <form id="checkoutForm" novalidate>
+      <div class="field">
+        <label for="fName">Full name</label>
+        <input id="fName" name="name" type="text" required autocomplete="name" placeholder="e.g. Marie Joseph">
+      </div>
+      <div class="field">
+        <label for="fPhone">Phone / WhatsApp</label>
+        <input id="fPhone" name="phone" type="tel" required autocomplete="tel" placeholder="e.g. (767) 245-0213">
+      </div>
+      <div class="field">
+        <label for="fAddr">Delivery address / Parish / Pickup note</label>
+        <input id="fAddr" name="address" type="text" required autocomplete="street-address" placeholder="Roseau, Dominica or Pickup">
+      </div>
+      <div class="field-row">
+        <div class="field">
+          <label for="fPay">Payment method</label>
+          <select id="fPay" name="payment">
+            <option value="Cash on Delivery">Cash on Delivery</option>
+            <option value="Bank / Mobile Transfer">Bank / Mobile Transfer</option>
+            <option value="WhatsApp Arrangement">WhatsApp Arrangement</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="fNote">Order note (optional)</label>
+          <input id="fNote" name="note" type="text" placeholder="Extra spicy, gift, etc.">
+        </div>
+      </div>
+      <div class="form-total">
+        <span>Total due</span>
+        <strong id="formTotal">EC$0.00</strong>
+      </div>
+      <button class="btn primary" type="submit">Place order</button>
+    </form>
+  </div>
+</div>
+
+<!-- Media manager modal -->
+<div class="modal" id="mediaModal" role="dialog" aria-modal="true" aria-labelledby="mediaTitle">
+  <div class="modal-card">
+    <h2 id="mediaTitle">Load your photos &amp; video</h2>
+    <p class="modal-sub">
+      Pick your actual images/video from your phone or computer. They will appear across the storefront immediately and be remembered on this device.
+    </p>
+
+    <div class="media-slots" id="mediaSlots"></div>
+
+    <div class="field">
+      <label for="promoVideoFile">Promo video (MP4 / MOV / WEBM)</label>
+      <input id="promoVideoFile" type="file" accept="video/*">
+    </div>
+
+    <div style="display:flex;gap:10px;margin-top:18px">
+      <button class="btn primary" id="closeMediaBtn" type="button">Done</button>
+      <button class="btn" id="resetMediaBtn" type="button" style="background:#eee;color:var(--ink)">Reset defaults</button>
+    </div>
+  </div>
+</div>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+/* =========================================================
+   1. PRODUCT CATALOG — Kweyol Spices DM
+   Prices stored in XCD (Eastern Caribbean Dollar)
+   ========================================================= */
+const XCD_TO_USD = 0.37;
+
+const PRODUCTS = [
+  {
+    id:'ks-1',
+    name:'Kweyol Green Seasoning — Signature Jar',
+    cat:'Single Jars',
+    priceXcd: 24.00,
+    tag:'Best Seller',
+    imgSlot:'jarClosed',
+    imgFile:'kweyol-3.jpg',
+    fallbackType:'jar',
+    desc:'Our classic glass jar with black lid. Fresh herbs, garlic, peppers & authentic Dominican spices. 100% natural, no preservatives.'
+  },
+  {
+    id:'ks-2',
+    name:'Kweyol Green Seasoning — Fresh Batch (Open Jar)',
+    cat:'Single Jars',
+    priceXcd: 24.00,
+    tag:'100% Natural',
+    imgSlot:'jarOpenTop',
+    imgFile:'kweyol-1.jpg',
+    fallbackType:'open',
+    desc:'Rich, vibrant green seasoning packed fresh. Perfect marinade for chicken, fish, pork, and rice dishes.'
+  },
+  {
+    id:'ks-3',
+    name:'Kweyol Green Seasoning — Twin Pack',
+    cat:'Bundles',
+    priceXcd: 45.00,
+    tag:'Save EC$3',
+    imgSlot:'poster1',
+    imgFile:'kweyol-4.jpg',
+    fallbackType:'poster1',
+    desc:'Two signature jars of Kweyol Spices DM Green Seasoning. Taste the Nature Isle — great for weekly cooking.'
+  },
+  {
+    id:'ks-4',
+    name:'Family / Wholesale 4-Pack',
+    cat:'Bundles',
+    priceXcd: 85.00,
+    tag:'Best Value',
+    imgSlot:'jarOpenSide',
+    imgFile:'kweyol-2.jpg',
+    fallbackType:'open',
+    desc:'Four jars for big family meals, gatherings, or resale. Authentic Dominican recipe made in Dominica with love.'
+  },
+  {
+    id:'ks-5',
+    name:'Island Gift Box — Seasoning + Recipe Card',
+    cat:'Bundles',
+    priceXcd: 55.00,
+    tag:'Gift Ready',
+    imgSlot:'poster2',
+    imgFile:'kweyol-5.jpg',
+    fallbackType:'poster2',
+    desc:'Two jars presented in a Kweyol Spices DM gift pack with a Dominican marinade guide. Perfect souvenir.'
+  },
+  {
+    id:'ks-6',
+    name:'Restaurant / Bulk Tub — 2kg',
+    cat:'Wholesale',
+    priceXcd: 110.00,
+    tag:'Food Service',
+    imgSlot:'poster1',
+    imgFile:'kweyol-4.jpg',
+    fallbackType:'poster1',
+    desc:'Large-format green seasoning for restaurants, caterers, and food vendors. Made fresh to order.'
+  }
+];
+
+/* =========================================================
+   2. MEDIA STORAGE (so your uploaded photos & video persist)
+   ========================================================= */
+const MEDIA_KEY = 'kweyol-media-v1';
+const DEFAULT_MEDIA = {
+  jarClosed:   'kweyol-3.jpg',
+  jarOpenTop:  'kweyol-1.jpg',
+  jarOpenSide: 'kweyol-2.jpg',
+  poster1:     'kweyol-4.jpg',
+  poster2:     'kweyol-5.jpg',
+  video:       'kweyol-video.mp4'
+};
+
+function loadMedia(){
+  try {
+    const saved = JSON.parse(localStorage.getItem(MEDIA_KEY) || '{}');
+    return { ...DEFAULT_MEDIA, ...saved };
+  } catch { return { ...DEFAULT_MEDIA }; }
+}
+function saveMedia(){
+  try { localStorage.setItem(MEDIA_KEY, JSON.stringify(media)); } catch {}
+}
+let media = loadMedia();
+
+/* Stylised SVG placeholders if image files aren't in folder yet */
+function makeFallback(kind){
+  const map = {
+    hero:    { bg1:'#0b4225', bg2:'#7da32b', title:'Kweyol Spices DM', sub:'Authentic Dominican Green Seasoning' },
+    jar:     { bg1:'#e7f0d8', bg2:'#b5cc7a', title:'Kweyol Spices DM', sub:'Signature Glass Jar · Green Seasoning' },
+    open:    { bg1:'#dff0c8', bg2:'#86ad38', title:'Fresh Green Seasoning', sub:'100% Natural · Made in Dominica' },
+    poster1: { bg1:'#f3f6ea', bg2:'#c8dc9a', title:'Taste the Nature Isle', sub:'100% Natural · No Preservatives' },
+    poster2: { bg1:'#0b4225', bg2:'#4f7a22', title:'Green Seasoning', sub:'Call / WhatsApp (767) 245-0213' }
+  }[kind] || { bg1:'#e7f0d8', bg2:'#b5cc7a', title:'Kweyol Spices DM', sub:'Green Seasoning' };
+
+  const svg = `<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 650'>
+    <defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'>
+      <stop offset='0' stop-color='${map.bg1}'/>
+      <stop offset='1' stop-color='${map.bg2}'/>
+    </linearGradient></defs>
+    <rect width='800' height='650' fill='url(#g)'/>
+    <circle cx='400' cy='250' r='110' fill='rgba(255,255,255,.18)'/>
+    <text x='400' y='280' font-size='86' text-anchor='middle'>🌿</text>
+    <text x='400' y='430' font-family='Georgia,serif' font-weight='bold' font-size='44' fill='${kind==='poster2'||kind==='hero'?'#eef8df':'#0b4225'}' text-anchor='middle'>${map.title}</text>
+    <text x='400' y='478' font-family='sans-serif' font-size='22' fill='${kind==='poster2'||kind==='hero'?'#d6ec79':'#355a2a'}' text-anchor='middle'>${map.sub}</text>
+    <text x='400' y='560' font-family='sans-serif' font-size='16' fill='${kind==='poster2'||kind==='hero'?'#cfe3cd':'#57704f'}' text-anchor='middle'>Click "📷 Media" to load your photo</text>
+  </svg>`;
+  return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
+}
+
+function useFallback(imgEl, kind){
+  imgEl.onerror = null;
+  imgEl.src = makeFallback(kind);
+}
+
+function resolveMedia(slot, fallbackFile, fallbackKind){
+  const val = media[slot];
+  if (val && (val.startsWith('data:') || val.startsWith('blob:'))) return val;
+  return fallbackFile || makeFallback(fallbackKind);
+}
+
+function applyMediaToPage(){
+  // Hero uses poster2 (the tall call/WhatsApp jar poster)
+  const heroImg = $('#heroImg');
+  heroImg.onerror = () => useFallback(heroImg, 'hero');
+  heroImg.src = resolveMedia('poster2', 'kweyol-5.jpg', 'hero');
+
+  // Thumbnails
+  const slotToFallback = {
+    jarClosed:   ['kweyol-3.jpg','jar'],
+    jarOpenTop:  ['kweyol-1.jpg','open'],
+    jarOpenSide: ['kweyol-2.jpg','open'],
+    poster1:     ['kweyol-4.jpg','poster1'],
+    poster2:     ['kweyol-5.jpg','poster2'],
+    video:       ['kweyol-4.jpg','poster1']
+  };
+
+  document.querySelectorAll('.thumb-btn').forEach(btn => {
+    const slot = btn.dataset.slot;
+    const img = btn.querySelector('img');
+    if (!img) return;
+    const [file, kind] = slotToFallback[slot] || ['', 'jar'];
+    img.onerror = () => useFallback(img, kind);
+    img.src = resolveMedia(slot, file, kind);
+  });
+
+  // If current stage is showing jarClosed or another, refresh it
+  showStageSlot(currentStageSlot);
+}
+
+/* =========================================================
+   3. HELPERS & STATE
+   ========================================================= */
+const $ = sel => document.querySelector(sel);
+const STORAGE_KEY = 'kweyol-cart-v1';
+
+const state = {
+  cart: loadCart(),
+  filter: 'All',
+  query: '',
+  currency: 'XCD'
+};
+
+function moneyFromXcd(xcd){
+  if (state.currency === 'USD'){
+    return '$' + (xcd * XCD_TO_USD).toFixed(2) + ' USD';
+  }
+  return 'EC$' + xcd.toFixed(2);
+}
+
+function loadCart(){
+  try {
+    const raw = JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
+    return Array.isArray(raw) ? raw.filter(i => i && i.id && i.qty > 0) : [];
+  } catch { return []; }
+}
+function saveCart(){
+  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state.cart)); } catch {}
+}
+
+/* =========================================================
+   4. GALLERY STAGE
+   ========================================================= */
+let currentStageSlot = 'jarClosed';
+const STAGE_LABELS = {
+  jarClosed:   'Closed Signature Jar',
+  jarOpenTop:  'Open Jar — Top View',
+  jarOpenSide: 'Open Jar — Fresh Texture',
+  poster1:     'Taste the Nature Isle Poster',
+  poster2:     'Authentic Dominican Green Seasoning',
+  video:       'Kweyol Spices DM Promo Video'
+};
+
+function showStageSlot(slot){
+  currentStageSlot = slot;
+  const stage = $('#stageMain');
+  const tag = $('#stageTag');
+  tag.textContent = STAGE_LABELS[slot] || 'Kweyol Spices DM';
+
+  document.querySelectorAll('.thumb-btn').forEach(b => {
+    b.classList.toggle('active', b.dataset.slot === slot);
+  });
+
+  if (slot === 'video'){
+    const src = media.video || 'kweyol-video.mp4';
+    stage.innerHTML = `
+      <span class="stage-tag">${STAGE_LABELS.video}</span>
+      <video controls playsinline poster="${resolveMedia('poster2','kweyol-5.jpg','poster2')}">
+        <source src="${src}" type="video/mp4">
+        Your browser does not support video playback.
+      </video>
+    `;
+    return;
+  }
+
+  const map = {
+    jarClosed:   ['kweyol-3.jpg','jar'],
+    jarOpenTop:  ['kweyol-1.jpg','open'],
+    jarOpenSide: ['kweyol-2.jpg','open'],
+    poster1:     ['kweyol-4.jpg','poster1'],
+    poster2:     ['kweyol-5.jpg','poster2']
+  };
+  const [file, kind] = map[slot] || ['kweyol-3.jpg','jar'];
+  const src = resolveMedia(slot, file, kind);
+
+  stage.innerHTML = `
+    <span class="stage-tag">${STAGE_LABELS[slot]}</span>
+    <img id="stageMedia" src="${src}" alt="${STAGE_LABELS[slot]}" onerror="useFallback(this,'${kind}')">
+  `;
+}
+
+/* =========================================================
+   5. RENDER: FILTERS & PRODUCTS
+   ========================================================= */
+function renderFilters(){
+  const cats = ['All', ...new Set(PRODUCTS.map(p => p.cat))];
+  $('#filters').innerHTML = cats.map(c =>
+    `<button class="chip${c === state.filter ? ' active' : ''}" data-cat="${c}">${c}</button>`
+  ).join('');
+}
+
+function visibleProducts(){
+  const q = state.query.trim().toLowerCase();
+  return PRODUCTS.filter(p => {
+    const catOk = state.filter === 'All' || p.cat === state.filter;
+    const qOk = !q || p.name.toLowerCase().includes(q) || p.desc.toLowerCase().includes(q);
+    return catOk && qOk;
+  });
+}
+
+function renderProducts(){
+  const items = visibleProducts();
+  const grid = $('#grid');
+
+  if (!items.length){
+    grid.innerHTML = `<div class="no-results">
+      <div style="font-size:36px;margin-bottom:10px">🌿</div>
+      <strong>No products found</strong><br>
+      <span style="font-size:14px">Try a different search or category.</span>
+    </div>`;
+    return;
+  }
+
+  grid.innerHTML = items.map(p => {
+    const src = resolveMedia(p.imgSlot, p.imgFile, p.fallbackType);
+    return `
+      <article class="card">
+        <div class="card-media">
+          <img src="${src}" alt="${p.name}" loading="lazy" onerror="useFallback(this,'${p.fallbackType}')">
+          ${p.tag ? `<span class="card-tag">${p.tag}</span>` : ''}
+        </div>
+        <div class="card-body">
+          <span class="cat">${p.cat}</span>
+          <h3>${p.name}</h3>
+          <p class="desc">${p.desc}</p>
+          <div class="card-foot">
+            <span class="price">${moneyFromXcd(p.priceXcd)}</span>
+            <button class="add" data-id="${p.id}">Add to cart</button>
+          </div>
+        </div>
+      </article>
+    `;
+  }).join('');
+}
+
+/* =========================================================
+   6. CART LOGIC
+   ========================================================= */
+function addToCart(id){
+  const existing = state.cart.find(i => i.id === id);
+  if (existing) existing.qty++;
+  else state.cart.push({ id, qty: 1 });
+
+  saveCart();
+  renderCart();
+  const p = PRODUCTS.find(x => x.id === id);
+  toast(`${p.name} added to cart`);
+}
+
+function setQty(id, qty){
+  if (qty <= 0){
+    state.cart = state.cart.filter(i => i.id !== id);
+  } else {
+    const item = state.cart.find(i => i.id === id);
+    if (item) item.qty = qty;
+  }
+  saveCart();
+  renderCart();
+}
+
+function cartLines(){
+  return state.cart
+    .map(i => ({ ...i, product: PRODUCTS.find(p => p.id === i.id) }))
+    .filter(i => i.product);
+}
+
+function subtotalXcd(){
+  return cartLines().reduce((sum, i) => sum + i.product.priceXcd * i.qty, 0);
+}
+
+function totalQty(){
+  return state.cart.reduce((sum, i) => sum + i.qty, 0);
+}
+
+function renderCart(){
+  const lines = cartLines();
+  const body = $('#cartItems');
+  $('#cartCount').textContent = totalQty();
+
+  if (!lines.length){
+    body.innerHTML = `<div class="empty">
+      <div class="big">🛒</div>
+      <strong>Your cart is empty</strong><br>
+      <span style="font-size:13.5px">Add some Kweyol Green Seasoning.</span>
+    </div>`;
+  } else {
+    body.innerHTML = lines.map(i => {
+      const src = resolveMedia(i.product.imgSlot, i.product.imgFile, i.product.fallbackType);
+      return `
+        <div class="cart-item">
+          <img src="${src}" alt="${i.product.name}" onerror="useFallback(this,'${i.product.fallbackType}')">
+          <div>
+            <p class="ci-name">${i.product.name}</p>
+            <p class="ci-price">${moneyFromXcd(i.product.priceXcd)} each</p>
+          </div>
+          <div class="ci-right">
+            <div class="qty">
+              <button data-act="dec" data-id="${i.id}" aria-label="Decrease quantity">−</button>
+              <span>${i.qty}</span>
+              <button data-act="inc" data-id="${i.id}" aria-label="Increase quantity">+</button>
+            </div>
+            <button class="remove" data-act="remove" data-id="${i.id}">Remove</button>
+          </div>
+        </div>
+      `;
+    }).join('');
+  }
+
+  const sub = subtotalXcd();
+  $('#subtotal').textContent = moneyFromXcd(sub);
+  $('#formTotal').textContent = moneyFromXcd(sub);
+  $('#checkoutBtn').disabled = !lines.length;
+  $('#waCartBtn').disabled = !lines.length;
+}
+
+/* =========================================================
+   7. DRAWER + MODAL CONTROLS
+   ========================================================= */
+function openCart(){
+  $('#drawer').classList.add('open');
+  $('#overlay').classList.add('show');
+  document.body.classList.add('no-scroll');
+}
+function closeCart(){
+  $('#drawer').classList.remove('open');
+  $('#overlay').classList.remove('show');
+  document.body.classList.remove('no-scroll');
+}
+function openModal(){
+  if (!cartLines().length) return;
+  closeCart();
+  $('#checkoutModal').classList.add('open');
+  document.body.classList.add('no-scroll');
+  setTimeout(() => $('#fName').focus(), 260);
+}
+function closeModal(){
+  $('#checkoutModal').classList.remove('open');
+  document.body.classList.remove('no-scroll');
+}
+
+function openMediaModal(){
+  renderMediaSlots();
+  $('#mediaModal').classList.add('open');
+  document.body.classList.add('no-scroll');
+}
+function closeMediaModal(){
+  $('#mediaModal').classList.remove('open');
+  document.body.classList.remove('no-scroll');
+}
+
+/* =========================================================
+   8. MEDIA MANAGER (Photos + Video from device)
+   ========================================================= */
+const SLOT_DEFS = [
+  { key:'jarClosed',   label:'1. Closed Jar (Black Lid)',      file:'kweyol-3.jpg' },
+  { key:'jarOpenTop',  label:'2. Open Jar — Top View',         file:'kweyol-1.jpg' },
+  { key:'jarOpenSide', label:'3. Open Jar — Side View',        file:'kweyol-2.jpg' },
+  { key:'poster1',     label:'4. Poster — Taste the Nature Isle', file:'kweyol-4.jpg' },
+  { key:'poster2',     label:'5. Poster — Call/WhatsApp 2450213', file:'kweyol-5.jpg' }
+];
+
+function renderMediaSlots(){
+  $('#mediaSlots').innerHTML = SLOT_DEFS.map(s => {
+    const loaded = media[s.key] && media[s.key].startsWith('data:');
+    return `
+      <div class="slot-row">
+        <div class="slot-info">
+          <strong>${s.label}</strong>
+          <span>${loaded ? '✅ Custom photo loaded' : 'Using folder file: ' + s.file}</span>
+        </div>
+        <label class="slot-pick">
+          Choose
+          <input type="file" accept="image/*" data-slot="${s.key}">
+        </label>
+      </div>
+    `;
+  }).join('');
+}
+
+// Compress image to reasonable data URL so localStorage doesn't overflow
+function fileToDataUrl(file, maxDim = 1000){
+  return new Promise((resolve, reject) => {
+    const reader = new FileReader();
+    reader.onload = () => {
+      const img = new Image();
+      img.onload = () => {
+        const scale = Math.min(1, maxDim / Math.max(img.width, img.height));
+        const canvas = document.createElement('canvas');
+        canvas.width = Math.round(img.width * scale);
+        canvas.height = Math.round(img.height * scale);
+        const ctx = canvas.getContext('2d');
+        ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+        resolve(canvas.toDataURL('image/jpeg', 0.86));
+      };
+      img.onerror = () => reject(new Error('Could not read image'));
+      img.src = reader.result;
+    };
+    reader.onerror = () => reject(new Error('File read failed'));
+    reader.readAsDataURL(file);
+  });
+}
+
+$('#mediaSlots').addEventListener('change', async e => {
+  const input = e.target.closest('input[type="file"][data-slot]');
+  if (!input || !input.files?.[0]) return;
+  const slot = input.dataset.slot;
+  try {
+    const dataUrl = await fileToDataUrl(input.files[0]);
+    media[slot] = dataUrl;
+    saveMedia();
+    applyMediaToPage();
+    renderProducts();
+    renderCart();
+    renderMediaSlots();
+    toast('Photo loaded!');
+  } catch {
+    toast('Could not load that image');
+  }
+});
+
+$('#promoVideoFile').addEventListener('change', e => {
+  const file = e.target.files?.[0];
+  if (!file) return;
+  const url = URL.createObjectURL(file);
+  media.video = url; // blob URL for current session (videos are too large for localStorage)
+  applyMediaToPage();
+  showStageSlot('video');
+  toast('Video loaded!');
+});
+
+$('#resetMediaBtn').addEventListener('click', () => {
+  media = { ...DEFAULT_MEDIA };
+  saveMedia();
+  applyMediaToPage();
+  renderProducts();
+  renderCart();
+  renderMediaSlots();
+  toast('Reset to default folder files');
+});
+
+/* =========================================================
+   9. TOAST
+   ========================================================= */
+let toastTimer;
+function toast(msg){
+  const el = $('#toast');
+  el.textContent = msg;
+  el.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => el.classList.remove('show'), 2200);
+}
+
+/* =========================================================
+   10. EVENT WIRING
+   ========================================================= */
+$('#thumbs').addEventListener('click', e => {
+  const btn = e.target.closest('.thumb-btn');
+  if (!btn) return;
+  showStageSlot(btn.dataset.slot);
+});
+
+$('#filters').addEventListener('click', e => {
+  const chip = e.target.closest('[data-cat]');
+  if (!chip) return;
+  state.filter = chip.dataset.cat;
+  renderFilters();
+  renderProducts();
+});
+
+$('#search').addEventListener('input', e => {
+  state.query = e.target.value;
+  renderProducts();
+});
+
+$('#curXcd').addEventListener('click', () => {
+  state.currency = 'XCD';
+  $('#curXcd').classList.add('active');
+  $('#curUsd').classList.remove('active');
+  renderProducts();
+  renderCart();
+});
+$('#curUsd').addEventListener('click', () => {
+  state.currency = 'USD';
+  $('#curUsd').classList.add('active');
+  $('#curXcd').classList.remove('active');
+  renderProducts();
+  renderCart();
+});
+
+$('#grid').addEventListener('click', e => {
+  const btn = e.target.closest('.add');
+  if (btn) addToCart(btn.dataset.id);
+});
+
+$('#cartItems').addEventListener('click', e => {
+  const btn = e.target.closest('[data-act]');
+  if (!btn) return;
+  const id = btn.dataset.id;
+  const item = state.cart.find(i => i.id === id);
+  if (!item) return;
+
+  if (btn.dataset.act === 'inc') setQty(id, item.qty + 1);
+  if (btn.dataset.act === 'dec') setQty(id, item.qty - 1);
+  if (btn.dataset.act === 'remove') setQty(id, 0);
+});
+
+$('#cartBtn').addEventListener('click', openCart);
+$('#closeCart').addEventListener('click', closeCart);
+$('#overlay').addEventListener('click', closeCart);
+$('#checkoutBtn').addEventListener('click', openModal);
+$('#openMediaBtn').addEventListener('click', openMediaModal);
+$('#openMediaBtn2').addEventListener('click', openMediaModal);
+$('#closeMediaBtn').addEventListener('click', closeMediaModal);
+
+$('#checkoutModal').addEventListener('click', e => {
+  if (e.target.id === 'checkoutModal') closeModal();
+});
+$('#mediaModal').addEventListener('click', e => {
+  if (e.target.id === 'mediaModal') closeMediaModal();
+});
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape'){
+    if ($('#mediaModal').classList.contains('open')) closeMediaModal();
+    else if ($('#checkoutModal').classList.contains('open')) closeModal();
+    else closeCart();
+  }
+});
+
+/* =========================================================
+   11. WHATSAPP DIRECT ORDER
+   ========================================================= */
+function buildWhatsAppMessage(){
+  const lines = cartLines();
+  let msg = 'Hello Kweyol Spices DM! I would like to order:\n\n';
+  lines.forEach(i => {
+    msg += `• ${i.qty} × ${i.product.name} — ${moneyFromXcd(i.product.priceXcd * i.qty)}\n`;
+  });
+  msg += `\nSubtotal: ${moneyFromXcd(subtotalXcd())}\n`;
+  msg += 'Please confirm availability and delivery.';
+  return encodeURIComponent(msg);
+}
+
+$('#waCartBtn').addEventListener('click', () => {
+  if (!cartLines().length) return;
+  window.open(`https://wa.me/17672450213?text=${buildWhatsAppMessage()}`, '_blank', 'noopener');
+});
+
+/* =========================================================
+   12. CHECKOUT SUBMISSION
+   ========================================================= */
+$('#checkoutForm').addEventListener('submit', e => {
+  e.preventDefault();
+
+  const form = e.target;
+  const data = Object.fromEntries(new FormData(form));
+
+  if (!data.name?.trim() || !data.phone?.trim() || !data.address?.trim()){
+    toast('Please fill in your name, phone/WhatsApp, and address');
+    return;
+  }
+
+  const orderId = 'KW-' + Math.random().toString(36).slice(2, 8).toUpperCase();
+  const totalStr = moneyFromXcd(subtotalXcd());
+  const count = totalQty();
+  const waLink = `https://wa.me/17672450213?text=${buildWhatsAppMessage()}`;
+
+  state.cart = [];
+  saveCart();
+  renderCart();
+
+  $('#modalCard').innerHTML = `
+    <div class="success">
+      <div class="check">✓</div>
+      <h2>Thank you, ${escapeHtml(data.name.split(' ')[0])}!</h2>
+      <p>Your order has been recorded.</p>
+      <p class="order-id">${orderId}</p>
+      <p style="margin-top:16px">${count} item${count === 1 ? '' : 's'} · ${totalStr}</p>
+      <p>Payment: ${escapeHtml(data.payment)} · Contact: ${escapeHtml(data.phone)}</p>
+      <p style="margin-top:14px;font-size:13.5px">To confirm immediately, send your order to our WhatsApp at <strong>(767) 245-0213</strong>.</p>
+      <div style="display:grid;gap:10px;margin-top:22px">
+        <a class="btn" href="${waLink}" target="_blank" rel="noopener"
+           style="display:block;text-align:center;text-decoration:none;background:#1faa59;color:#fff;border-radius:999px;padding:14px;font-weight:700">
+          💬 Confirm on WhatsApp (245-0213)
+        </a>
+        <button class="btn primary" id="doneBtn" type="button">Continue shopping</button>
+      </div>
+    </div>
+  `;
+
+  $('#doneBtn').addEventListener('click', () => {
+    closeModal();
+    location.reload();
+  });
+});
+
+function escapeHtml(s){
+  return String(s).replace(/[&<>"']/g, c => (
+    { '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c]
+  ));
+}
+
+/* =========================================================
+   13. INIT
+   ========================================================= */
+$('#year').textContent = new Date().getFullYear();
+renderFilters();
+renderProducts();
+renderCart();
+applyMediaToPage();
+showStageSlot('jarClosed');
+</script>
+</body>
+</html>
